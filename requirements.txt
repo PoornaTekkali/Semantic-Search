@@ -1,0 +1,7 @@
+pip install kaggle
+pip install pandas
+pip install httpx
+pip install sentence-transformers
+pip install tqdm
+pip install qdrant-client
+pip install streamlit
